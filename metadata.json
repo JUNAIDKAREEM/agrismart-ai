@@ -1,0 +1,7 @@
+{
+  "name": "AgriSmart – All-in-One Farmer Assistant",
+  "description": "An advanced agricultural companion using Gemini AI for crop recommendation, disease detection, real-time market prices, and weather forecasting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
